@@ -1,17 +1,8 @@
-<div align="center">
-
 # Tenth Man
 
-**A code review skill for AI coding agents.**
+> When nine people agree, the tenth must argue the opposite.
 
-*"When nine people agree, the tenth must argue the opposite."*
-
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Claude Code](https://img.shields.io/badge/Claude_Code-plugin-d97757)
-![Codex](https://img.shields.io/badge/Codex-skill-111111)
-![Cursor](https://img.shields.io/badge/Cursor-skill-555555)
-
-</div>
+A code review skill for AI coding agents.
 
 ---
 
