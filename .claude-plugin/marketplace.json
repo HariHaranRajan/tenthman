@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "tenthman",
+  "description": "Code review where six reviewers look at a change and a skeptic verifies every finding.",
+  "owner": {
+    "name": "HariHaranRajan",
+    "url": "https://github.com/HariHaranRajan"
+  },
+  "plugins": [
+    {
+      "name": "tenthman",
+      "description": "Six-lens code review with an adversarial verifier. Works on any repo, branch or MR.",
+      "source": "./",
+      "category": "development"
+    }
+  ]
+}

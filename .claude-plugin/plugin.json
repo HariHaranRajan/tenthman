@@ -1,0 +1,9 @@
+{
+  "name": "tenthman",
+  "version": "0.1.0",
+  "description": "Multi-lens code review: six independent reviewers, then a skeptic verifies every finding. Read-only.",
+  "author": {
+    "name": "HariHaranRajan",
+    "url": "https://github.com/HariHaranRajan"
+  }
+}
