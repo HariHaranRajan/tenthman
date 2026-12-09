@@ -1,4 +1,4 @@
-# Tenth Man
+<h1><img src="assets/logo.png" alt="Tenth Man logo" width="64" align="center">&nbsp; Tenth Man</h1>
 
 > When nine people agree, the tenth must argue the opposite.
 
