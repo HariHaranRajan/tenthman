@@ -27,9 +27,27 @@ It only reads code. It supports a second round that checks which earlier issues 
 /plugin install tenthman@tenthman
 ```
 
-**Codex, Cursor or any other agent:** copy `skills/tenthman-review/SKILL.md` into the agent's skills or rules folder, or tell the agent "Follow `<path>/SKILL.md`".
+**Codex** (CLI, IDE extension and app). Codex reads skills from `~/.agents/skills/`:
 
-**Prerequisite:** [ponytail](https://github.com/DietrichGebert/ponytail) for lens E:
+```bash
+rm -rf /tmp/tenthman && git clone --depth 1 https://github.com/HariHaranRajan/tenthman /tmp/tenthman && mkdir -p ~/.agents/skills && cp -R /tmp/tenthman/skills/tenthman-review ~/.agents/skills/
+```
+
+**Cursor.** Cursor reads skills from `~/.cursor/skills/`:
+
+```bash
+rm -rf /tmp/tenthman && git clone --depth 1 https://github.com/HariHaranRajan/tenthman /tmp/tenthman && mkdir -p ~/.cursor/skills && cp -R /tmp/tenthman/skills/tenthman-review ~/.cursor/skills/
+```
+
+For one repo only, copy the folder into `<repo>/.agents/skills/` (Codex) or `<repo>/.cursor/skills/` (Cursor) instead.
+
+**Any other agent:** copy `skills/tenthman-review/` into the agent's skills folder, or tell the agent "Follow `<path>/SKILL.md`".
+
+### Prerequisite: ponytail-review
+
+Lens E uses the `ponytail-review` skill from [ponytail](https://github.com/DietrichGebert/ponytail).
+
+Claude Code (two separate prompts):
 
 ```
 /plugin marketplace add DietrichGebert/ponytail
@@ -39,7 +57,22 @@ It only reads code. It supports a second round that checks which earlier issues 
 /plugin install ponytail@ponytail
 ```
 
-Start a new session after you install.
+Codex or Cursor: copy only the review skill. This skips ponytail's always-on mode.
+
+```bash
+rm -rf /tmp/ponytail && git clone --depth 1 https://github.com/DietrichGebert/ponytail /tmp/ponytail && mkdir -p ~/.agents/skills ~/.cursor/skills && cp -R /tmp/ponytail/skills/ponytail-review ~/.agents/skills/ && cp -R /tmp/ponytail/skills/ponytail-review ~/.cursor/skills/
+```
+
+### Check the install
+
+Restart the agent (fully quit Cursor and open it again), then:
+
+- **Codex:** type `$` and look for `tenthman-review`, or ask "Which skills do you have?"
+- **Cursor:** open Agent chat, type `/`, and look for `tenthman-review`, or check Customize → Skills.
+
+### Update
+
+Run the same commands again. They overwrite the old copy.
 
 ## Use
 
